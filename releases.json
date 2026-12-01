@@ -205,31 +205,6 @@
       "sha256": "EBA324804F6EB4AB8FEE05D614CF217D9F812FBDFF01741E73CBD2ED73828A0D",
       "prerelease": true,
       "notes": "学会メモ v0.2.0（2026-11-25・プレビュー）\n\n- 「学会 → セッション → 講演」の 3 段にしました。同じ学会の中にセッションをいくつでも作れます（ホームは学会の一覧）。\n- 学会の画面にセッションを日付順に並べ、会期（最初の日〜最後の日）を表示します。新しいセッションの日付は、その学会の最後のセッションの日から始まります。\n- セッションの編集で学会を選び直すと、別の学会へ移せます。\n- 0.1.0 で作ったデータ・バックアップは、学会名ごとにまとめて引き継ぎます（上書きインストールで OK）。\n\n説明・インストール方法: https://kijitora-no-hito.github.io/android-apps/gakkai_memo/\nSHA-256: EBA324804F6EB4AB8FEE05D614CF217D9F812FBDFF01741E73CBD2ED73828A0D"
-    },
-    {
-      "folder": "diorama_maker",
-      "tag": "dioramamaker-v0.2.0",
-      "title": "ジオラマメーカー v0.2.0（プレビュー）",
-      "apk": "dioramamaker-0.2.0-release.apk",
-      "sha256": "AEC3D4F90E1BB94EF0286272193FE73C1FA0733A7F84EAAAC44E5023007B5E04",
-      "prerelease": true,
-      "notes": "ジオラマメーカー v0.2.0（2026-12-01・プレビュー）\n\n初めての公開です。地図で選んだ範囲（一辺 250 m〜2 km）を、OpenStreetMap と国土地理院の空中写真・標高から写実寄りの 3D ジオラマに組み立てて見て回るアプリです。\n\n- 周回・歩行・飛行で見て回る。時刻で太陽と影が変わる。台座・周辺の遠景\n- 自分で作る: 建物・橋／高架・木・並木・森・生け垣を描いて 3D に反映\n- 書き出し: GLB・OBJ・STL（3D プリント向け）・PLY。自分で作った物だけも\n- 権限はインターネットだけ（地理院タイルと Overpass API からの取得）\n\n**Android の実機ではまだ確認していません**（エミュレータで確認）。不具合は Issues へお知らせください。\n\n出典: 地図データ © OpenStreetMap contributors（ODbL）／空中写真・標高: 国土地理院（地理院タイル）を加工して作成。書き出したモデルや画像を公開するときは出典の表記が必要です。\n\n説明・インストール方法: https://kijitora-no-hito.github.io/android-apps/diorama_maker/\nSHA-256: AEC3D4F90E1BB94EF0286272193FE73C1FA0733A7F84EAAAC44E5023007B5E04"
-    },
-    {
-      "folder": "diorama_maker_pc",
-      "distFolder": "diorama_maker",
-      "tag": "dioramamaker-pc-v0.2.0",
-      "title": "ジオラマメーカー for Windows v0.2.0（プレビュー）",
-      "apk": "DioramaMaker-0.2.0-setup.exe",
-      "sha256": "AE28C9D8B337A29F0292693B4A22D8BB8015DE0A67B0CE4DBD0A7A343D5BBDD3",
-      "extraApks": [
-        {
-          "apk": "DioramaMaker-0.2.0-win-x64.zip",
-          "sha256": "1443EFA330950AF0634813BBB02E8A70AEF34C9670513A6048527F9F8FFE81E3"
-        }
-      ],
-      "prerelease": true,
-      "notes": "ジオラマメーカー for Windows v0.2.0（2026-12-01・プレビュー）\n\nAndroid 版 0.2.0 と同じ作り方・同じ機能の Windows 版です（一覧・作成・3D ビューア・自分で作る・書き出し）。マウスとキーボードで操作します。\n\n- DioramaMaker-0.2.0-setup.exe: インストーラ（管理者権限は不要）\n- DioramaMaker-0.2.0-win-x64.zip: インストール不要（展開して DioramaMaker.exe を起動）\n- Windows 10 / 11（64 bit）、OpenGL 3.3 が使える GPU。Java は同梱\n- コード署名をしていないので「Windows によって PC が保護されました」と出ます。［詳細情報］→［実行］で開けます\n- Windows 11（AMD Radeon）で確認。ほかの GPU では未確認です\n\n出典: 地図データ © OpenStreetMap contributors（ODbL）／空中写真・標高: 国土地理院（地理院タイル）を加工して作成。\n\n説明・入手方法: https://kijitora-no-hito.github.io/android-apps/diorama_maker/\nSHA-256（setup.exe）: AE28C9D8B337A29F0292693B4A22D8BB8015DE0A67B0CE4DBD0A7A343D5BBDD3\nSHA-256（zip）: 1443EFA330950AF0634813BBB02E8A70AEF34C9670513A6048527F9F8FFE81E3"
     }
   ]
 }

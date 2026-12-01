@@ -36,7 +36,6 @@ PAGES = [
     "cycle_route_logger",
     "drive_logger",
     "gakkai_memo",
-    "diorama_maker",
 ]
 
 ROOT = Path(__file__).resolve().parent.parent
