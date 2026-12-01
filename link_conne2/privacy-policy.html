@@ -17,7 +17,7 @@
 <body>
 
 <h1>りんくこねこね（Link Conne2）プライバシーポリシー</h1>
-<p class="updated">最終更新日: 2026年9月24日（Google Play 版の提供開始に合わせ、配布元ごとの「ネットワーク通信」の違いを明記）</p>
+<p class="updated">最終更新日: 2026年12月1日（Windows の PC 版を追加。PC 版は通信しません）</p>
 
 <h2>収集する情報</h2>
 <p>
@@ -27,11 +27,12 @@
 
 <h2>ネットワーク通信</h2>
 <p>
-ゲーム本体はインターネットに接続せずに動作します。本アプリには入手先によって次の 2 つの版があり、通信の有無だけが異なります。
+ゲーム本体はインターネットに接続せずに動作します。本アプリには次の 3 つの版があり、通信の有無が異なります。
 </p>
 <ul>
 <li><strong>Google Play 版</strong>: <strong>一切通信しません。</strong>Android の権限も要求しません（<code>INTERNET</code> 権限もありません）。更新は Google Play から配信されます。</li>
-<li><strong>tsukutta.app 版</strong>（APK の直接配布）: 次の「アップデート確認」のためだけに <code>INTERNET</code> 権限を使います。</li>
+<li><strong>tsukutta.app 版</strong>（APK の直接配布。GitHub で配っている APK も同じものです）: 次の「アップデート確認」のためだけに <code>INTERNET</code> 権限を使います。</li>
+<li><strong>Windows の PC 版</strong>: <strong>一切通信しません。</strong>アップデート確認もありません。</li>
 </ul>
 <p>
 <strong>アップデート確認（tsukutta.app 版のみ）</strong>: APK の直接配布には自動更新がありません。
@@ -52,8 +53,8 @@ User-Agent（例: <code>LinkConne2/1.2.0 (Android; update check)</code>）は配
 <p>
 ゲームの進行状況（クリアしたステージ、獲得した星、チュートリアルの完了状況、プレイ時間、
 チャレンジモードの記録と入力された名前、音量や言語の設定、フリーモードで保存した盤面）は、
-<strong>利用者の端末内にのみ</strong>保存されます。これらが外部に送信されることはありません。
-本アプリをアンインストールすると、これらのデータは削除されます。
+<strong>利用者の端末内にのみ</strong>保存されます（PC 版では PC の <code>%APPDATA%\LinkConne2</code>）。これらが外部に送信されることはありません。
+本アプリをアンインストールすると、これらのデータは削除されます（PC 版はアンインストールのときに削除するかを選べます。既定は残します）。
 </p>
 <p>
 チャレンジモードのランキングに入力する名前は端末内のランキング表示にのみ使われます。
@@ -69,7 +70,7 @@ User-Agent（例: <code>LinkConne2/1.2.0 (Android; update check)</code>）は配
 <h2>外部サービスへの遷移</h2>
 <p>
 結果画面の「X で共有」ボタンを押した場合に限り、端末の標準的な共有機能を通じて
-X（旧 Twitter）の投稿画面が開きます。この操作は利用者が明示的にボタンを押した場合にのみ発生し、
+X（旧 Twitter）の投稿画面が開きます（PC 版ではブラウザで開きます）。この操作は利用者が明示的にボタンを押した場合にのみ発生し、
 本アプリが自動的に外部へ情報を送ることはありません。遷移先での取り扱いは
 当該サービスのプライバシーポリシーに従います。
 </p>
@@ -96,7 +97,7 @@ tsukutta.app 版で、アップデートのお知らせや設定画面の「配�
 <hr>
 
 <h1>Link Conne2 Privacy Policy</h1>
-<p class="updated">Last updated: September 24, 2026 ("Network Access" now explains how the Google Play and tsukutta.app editions differ)</p>
+<p class="updated">Last updated: December 1, 2026 (added the Windows PC edition, which makes no network connections)</p>
 
 <h2>Information We Collect</h2>
 <p>
@@ -107,14 +108,15 @@ device identifiers, or any other personal information.
 
 <h2>Network Access</h2>
 <p>
-The game itself runs without an internet connection. The App comes in two editions depending on
-where you got it, and they differ only in network access:
+The game itself runs without an internet connection. The App comes in three editions,
+and they differ in network access:
 </p>
 <ul>
 <li><strong>Google Play edition</strong>: <strong>makes no network connections at all</strong> and requests
 no Android permissions (not even <code>INTERNET</code>). Updates are delivered by Google Play.</li>
-<li><strong>tsukutta.app edition</strong> (direct APK download): uses the <code>INTERNET</code> permission
+<li><strong>tsukutta.app edition</strong> (direct APK download; the APK distributed on GitHub is the same file): uses the <code>INTERNET</code> permission
 solely for the update check described below.</li>
+<li><strong>Windows PC edition</strong>: <strong>makes no network connections at all</strong>. It has no update check.</li>
 </ul>
 <p>
 <strong>Update check (tsukutta.app edition only)</strong>: a direct APK download has no automatic
@@ -135,8 +137,8 @@ checks only when you press "Check now" in Settings.
 <p>
 Game progress (cleared stages, stars earned, tutorial completion, play time, challenge mode
 records and the name you enter, volume and language settings, and boards saved in Free mode)
-is stored <strong>only on your device</strong>. None of it is transmitted. Uninstalling the App
-deletes this data.
+is stored <strong>only on your device</strong> (on the PC edition, in <code>%APPDATA%\LinkConne2</code>). None of it is transmitted. Uninstalling the App
+deletes this data (the PC edition's uninstaller asks whether to delete it; the default is to keep it).
 </p>
 <p>
 The name entered for the challenge leaderboard is used solely for the on-device leaderboard
@@ -152,7 +154,7 @@ third-party analytics or advertising SDKs.
 <h2>Links to External Services</h2>
 <p>
 Pressing the "Share on X" button on the result screen opens the X (formerly Twitter) compose
-screen through your device's standard sharing mechanism. This happens only when you explicitly
+screen through your device's standard sharing mechanism (in your browser on the PC edition). This happens only when you explicitly
 press that button; the App never sends information externally on its own. Anything that happens
 after that is governed by that service's own privacy policy.
 </p>

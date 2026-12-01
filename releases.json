@@ -145,6 +145,22 @@
       "notes": "自転車ルートロガー v0.13.0（2026-11-23）\n\n- 設定「測位の方式」に「u-blox 受信機（USB）」を追加しました（USB でつないだ GNSS 受信機の位置で記録。届かない間は端末の GPS で代用）\n- u-blox 受信機の生データ（.ubx）を記録ごとに保存・共有できるようにしました（設定で ON。既定 OFF）\n- u-blox 受信機に RTK 補正（NTRIP キャスター）を送れるようにしました（設定で ON。既定 OFF。補正サービスのアカウントが必要）\n- 受信機がつながっている間のための権限（接続した機器のフォアグラウンドサービス）が増えました。プライバシーポリシーを更新しました\n- 前の版からの上書きで、記録とプランはそのまま残ります\n\n説明・インストール方法: https://kijitora-no-hito.github.io/android-apps/cycle_route_logger/\nSHA-256: 78AF20AC28A68B969EE92CD572BB95AA12EF8B2C8DBECB26A6B05E24212B8899"
     },
     {
+      "folder": "link_conne2_pc",
+      "distFolder": "link_conne2",
+      "tag": "linkconne2-pc-v1.3.2",
+      "title": "りんくこねこね for Windows v1.3.2",
+      "apk": "LinkConne2-1.3.2-setup.exe",
+      "sha256": "407A738E050DD359815D11A9FC6BCAEC337B330D9D5A6DBF7631D5D1CB375297",
+      "prerelease": false,
+      "notes": "りんくこねこね for Windows v1.3.2（2026-12-01）\n\n- りんくこねこねの Windows 版（PC 版）の最初の公開です。Android 版 1.3.2 と同じ画面・同じ内容を、マウスで遊べます（左ドラッグで機材の配置と移動、右ドラッグで盤面の移動、ホイールで拡大・縮小、Esc で戻る、F11 で全画面）。\n- インターネットには接続しません（アップデートの確認もしません）。セーブデータは %APPDATA%\\LinkConne2 に保存します。\n- setup.exe はインストーラ（管理者の権限は不要）、zip は展開して LinkConne2.exe を開く版です。中身は同じです。\n- Android 版は変更ありません（1.3.2 のまま）。\n\n説明・入れ方: https://kijitora-no-hito.github.io/android-apps/link_conne2/\nSHA-256（setup.exe）: 407A738E050DD359815D11A9FC6BCAEC337B330D9D5A6DBF7631D5D1CB375297\nSHA-256（zip）: 0EBB1CA1814FE359A6C8FA92DE54405D66CFC2FF1BE250DAD34FCD7A0114F3ED",
+      "extraApks": [
+        {
+          "apk": "LinkConne2-1.3.2-win-x64.zip",
+          "sha256": "0EBB1CA1814FE359A6C8FA92DE54405D66CFC2FF1BE250DAD34FCD7A0114F3ED"
+        }
+      ]
+    },
+    {
       "folder": "phonetic_hound_pc",
       "distFolder": "phonetic_hound",
       "tag": "phonetichound-pc-v1.10.1",
