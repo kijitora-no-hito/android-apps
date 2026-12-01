@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ジオラマメーカー プライバシーポリシー</title>
+<style>
+  body { font-family: system-ui, sans-serif; line-height: 1.7; max-width: 760px; margin: 0 auto; padding: 16px; color: #222; background: #fff; }
+  h1 { font-size: 1.5em; } h2 { font-size: 1.15em; margin-top: 1.6em; }
+  @media (prefers-color-scheme: dark) { body { color: #e6e6e6; background: #15181c; } a { color: #8cc4ef; } }
+</style>
+</head>
+<body>
+<h1>ジオラマメーカー プライバシーポリシー</h1>
+<p>最終更新: 2026年12月1日（0.2.0。Android 版・Windows 版 共通）</p>
+
+<h2>集める情報</h2>
+<p>このアプリは個人の情報を集めません。位置情報・カメラ・連絡先などの権限は使いません（Android 版の権限は「インターネット」だけです）。
+広告・アクセス解析・アカウント登録・作者のサーバーへの送信はありません。</p>
+
+<h2>外部への送信</h2>
+<p>ジオラマを作るときと、範囲を選ぶ地図を表示するときに、次の公開サービスからデータを取得します。</p>
+<ul>
+  <li><b>国土地理院（地理院タイル。cyberjapandata.gsi.go.jp）</b>: 範囲を選ぶ地図（淡色地図・空中写真）、ジオラマの地形（標高タイル）と色（シームレス空中写真）。
+    送られるのは、表示・作成する範囲のタイルの番号（場所が分かる情報）です。</li>
+  <li><b>Overpass API（OpenStreetMap のデータの検索サービス。overpass-api.de、つながらないときは overpass.kumi.systems / overpass.private.coffee）</b>:
+    建物・道路・川・木などのデータ。送られるのは、選んだ範囲の緯度経度の四隅と、取得するデータの種類を書いた検索の文です。1 つのジオラマにつき 1〜4 回です。</li>
+</ul>
+<p>どちらも通常の HTTP の通信なので、相手のサーバーには IP アドレスと、アプリの名前と版を書いた User-Agent（例: <code>DioramaMaker/0.2.0 (Android; +https://github.com/kijitora-no-hito/android-apps)</code>）が届きます。
+それぞれのサービスの運営者による記録の扱いは、各サービスの方針によります。名前・端末の識別子・作ったジオラマの中身・書き出したファイルは送りません。</p>
+
+<h2>端末（PC）の中に保存するもの</h2>
+<ul>
+  <li>取得したデータ（OpenStreetMap のデータ・標高・空中写真）、焼き込んだ 3D モデル、自分で作った建物などの形、サムネイル、設定。
+    Android 版はこのアプリ専用の場所、Windows 版は <code>%APPDATA%\DioramaMaker</code> と <code>%LOCALAPPDATA%\DioramaMaker</code> に保存します。</li>
+  <li>スクリーンショット: Android 版は共有の画面で選んだ先へ渡します。Windows 版は「ピクチャ」の <code>DioramaMaker</code> フォルダに保存します。</li>
+  <li>書き出したファイル（GLB / OBJ / STL / PLY）: 利用者が選んだ場所に保存します。</li>
+</ul>
+<p>Android 版は端末のクラウドバックアップの対象にしていません。</p>
+
+<h2>削除</h2>
+<p>アプリの一覧から個々のジオラマを削除できます。Android 版はアンインストールで全部消えます。Windows 版はアンインストールのときに、作ったジオラマも消すかを聞きます（地図のキャッシュは消します）。</p>
+
+<h2>出典</h2>
+<p>地図データ © OpenStreetMap contributors（ODbL）。空中写真・標高: 国土地理院（地理院タイル）を加工して作成。
+このアプリは国土地理院・OpenStreetMap 財団・各 Overpass API の運営者が作成・承認したものではありません。</p>
+
+<h2>お問い合わせ</h2>
+<p><a href="https://github.com/kijitora-no-hito/android-apps/issues">GitHub の Issues</a> からお願いします。</p>
+</body>
+</html>

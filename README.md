@@ -102,6 +102,11 @@ APK を直接ダウンロードしてインストールする形で配ってい�
 <td><b><a href="gakkai_memo/">学会メモ</a></b>（v0.2.0・プレビュー）<br>学会の聴講中に講演ごとにスライドの写真とメモを残す。書きながら写真を挿入・写真ごとのメモ・予稿の写真/PDF。シャッター音なし・通信なし。</td>
 <td align="center"><img src="gakkai_memo/images/qr.png" width="140" alt="学会メモのページの QR コード"></td>
 </tr>
+<tr>
+<td align="center"><a href="diorama_maker/"><img src="diorama_maker/images/icon.png" width="80" alt="ジオラマメーカー"></a></td>
+<td><b><a href="diorama_maker/">ジオラマメーカー</a></b>（v0.2.0・Windows 版あり・プレビュー）<br>地図で選んだ範囲を、OpenStreetMap と国土地理院の空中写真・標高から写実的な 3D ジオラマに。建物や木を描き足し、GLB / OBJ / STL / PLY に書き出せます。</td>
+<td align="center"><img src="diorama_maker/images/qr.png" width="140" alt="ジオラマメーカーのページの QR コード"></td>
+</tr>
 </table>
 
 ## インストール方法（共通）
