@@ -2,7 +2,7 @@
 
 # Phonetic Hound Versus
 
-> **1.1.0（2026-12-08）を公開しました。** 特殊攻撃 34 種類を追加し、溜めの時間を 1/3 にしました。**1.0.0 以前の版とはオンラインで一緒に遊べません。** 前の版を入れている方は 1.1.0 に入れ直してください（上書きでき、設定は残ります）。
+> **1.2.0（2026-12-08）を公開しました。** ステージ 10 種類と、相棒と 2 人で戦う **2on2 アーケード**（協力プレイ・協力で参加 / 敵として乱入）を追加しました。**1.1.0 以前の版とはオンラインで一緒に遊べません。** 前の版を入れている方は 1.2.0 に入れ直してください（上書きでき、設定・記録・作った AI は残ります）。
 
 [Phonetic Hound](https://kijitora-no-hito.github.io/android-apps/phonetic_hound/) の世界のアンテナ使いたちが、光の壁に囲まれた闘技場で戦う、横画面の TPS 対戦ゲームです。
 Android 版と Windows 版があり、**オンライン対戦では Android と Windows で一緒に遊べます**。
@@ -22,20 +22,22 @@ Android 版と Windows 版があり、**オンライン対戦では Android と 
 - 2:05 ごろ アンテナ 8 種の技（溜め完了・ローリング溜め・疾走溜め）
 - 4:21 実際の対戦（3 試合。最後の試合は決着まで）
 
-### [ユーザマニュアル（PDF・50 ページ・約 8 MB）](https://kijitora-no-hito.github.io/android-apps/phonetic_hound_versus/PhoneticHoundVersus-manual.pdf)
+### [ユーザマニュアル（PDF・55 ページ・約 9.5 MB）](https://kijitora-no-hito.github.io/android-apps/phonetic_hound_versus/PhoneticHoundVersus-manual.pdf)
 
-入れ方・操作・戦い方・アンテナ 8 種・遊ぶモード・オンライン対戦・**AI 作成の全項目**・設定・困ったときを、図と画面写真つきでまとめた説明書です（1.1.0 用。画面写真は 1.0.0 のものです）。
+入れ方・操作・戦い方・アンテナ 8 種・遊ぶモード（**ステージ・2on2 アーケード・協力 / 乱入**）・オンライン対戦・**AI 作成の全項目**・設定・困ったときを、図と画面写真つきでまとめた説明書です（1.2.0 用。画面写真は 1.0.0〜1.2.0 のものです）。
 
 ## どんなゲーム？
 
 本家 Phonetic Hound の操作をもとに、人どうし・CPU と戦う対戦に作り直したゲームです。
 
 - **1 対 1 〜 4 対 4**（人数は両チーム別々に 1〜4 人）。ルールは 基本（KO された人は抜ける）/ KO 回数（5 秒で復活）/ リーダー戦（冠をかぶったリーダーが倒れたら負け）。
+- **ステージ 10 種**（訓練場・やぐら・川・長い壁・台地・丘・くぼ地・柱の森・堀と島・市街地）。段を跳んで登るやぐら、遅くなる水と橋、跳び越えられない壁、射線を切る丘や柱など。どのステージも南北で同じ条件。
+- **アーケード**（1 対 1 で 8 ステージ）と **2on2 アーケード**（自分と相棒の 2 人で、連携して動く CPU のコンビ 8 組と 2 対 2）。2on2 は CPU の相棒か、オンラインの協力プレイで。
 - **CPU 戦**（強さ EASY / NORMAL / HARD × 型 近接寄り / 射撃寄り / バランス）と、CPU どうしの試合の**観戦**（速さ 0.5〜4 倍・カメラ 自動 / 肩越し / 自由）。
-- **オンライン対戦**（部屋を作る / 番号で入る / 公開の部屋。Android と Windows の混ざった対戦。下の「オンライン対戦の遊び方」）。
+- **オンライン対戦**（部屋を作る / 番号で入る / 公開の部屋。Android と Windows の混ざった対戦。下の「オンライン対戦の遊び方」）。アーケードの乱入、2on2 の協力で参加 / 敵として乱入も。
 - **近接 = 光の刃**: アンテナを剣のように大きく振りかぶって斬る。刃はチームの色に光り、長さ = 届く距離。各段で相手へ大きく踏み込み、連続技の最後の段でダウン。横に入れて押すと相手の背後へ**回り込み斬り**、疾走中に押すと滑りながら斬る。
 - **遠距離**: アンテナから衝撃波の弾。**疾走中に押すと振り向きながら連射**。溜め完了で放すと、アンテナごとの範囲攻撃（全周の衝撃波・分散ビーム・光の柱・撃ちおろし・レーザーなど）。
-- **疾走（8 方向）・ジャンプ / ジャンプキャンセル・空中疾走・回避**。闘技場のコンテナの上にも乗れる。
+- **疾走（8 方向）・ジャンプ / ジャンプキャンセル・空中疾走・回避**。闘技場の箱・コンテナ・やぐらの上にも乗れる。
 - **電波の噛み合い**: 相手の攻撃の出かかりに電波を合わせると、相手は**半ダウン** → 近くで近接を押すと**致命の一撃**。外すと隙が残る読み合い。
 - **Lv 200 のセッティング**: 体力・近接・射撃・移動・疾走・スタミナ・回避に 200 ポイントを振り分ける（3 枠まで保存）。
 - **アンテナ 8 種**（ダイポール・八木・バイコニカル・ホーン・パラボラ・フェーズドアレイ・ディッシュ・フライング）。リーチ・振りの速さ・段数・弾・溜め完了の攻撃が変わる。
@@ -83,13 +85,13 @@ Android 版と Windows 版があり、**オンライン対戦では Android と 
 
 ## ダウンロード
 
-### [Android 版 APK をダウンロード（v1.1.0・mp3 同梱版・43.9 MB）](https://github.com/kijitora-no-hito/android-apps/releases/download/phonetichoundversus-v1.1.0/phonetichoundversus-1.1.0-release.apk)
+### [Android 版 APK をダウンロード（v1.2.0・mp3 同梱版・44.0 MB）](https://github.com/kijitora-no-hito/android-apps/releases/download/phonetichoundversus-v1.2.0/phonetichoundversus-1.2.0-release.apk)
 
-### [Android 版 APK・mp3 無し版（v1.1.0・5.8 MB）](https://github.com/kijitora-no-hito/android-apps/releases/download/phonetichoundversus-v1.1.0/phonetichoundversus-1.1.0-lite-release.apk)
+### [Android 版 APK・mp3 無し版（v1.2.0・5.8 MB）](https://github.com/kijitora-no-hito/android-apps/releases/download/phonetichoundversus-v1.2.0/phonetichoundversus-1.2.0-lite-release.apk)
 
-### [Windows 版インストーラをダウンロード（v1.1.0・mp3 同梱版・67.4 MB）](https://github.com/kijitora-no-hito/android-apps/releases/download/phonetichoundversus-v1.1.0/PhoneticHoundVersus-1.1.0-setup.exe)
+### [Windows 版インストーラをダウンロード（v1.2.0・mp3 同梱版・67.7 MB）](https://github.com/kijitora-no-hito/android-apps/releases/download/phonetichoundversus-v1.2.0/PhoneticHoundVersus-1.2.0-setup.exe)
 
-### [Windows 版インストーラ・mp3 無し版（v1.1.0・29.5 MB）](https://github.com/kijitora-no-hito/android-apps/releases/download/phonetichoundversus-v1.1.0/PhoneticHoundVersus-1.1.0-lite-setup.exe)
+### [Windows 版インストーラ・mp3 無し版（v1.2.0・29.9 MB）](https://github.com/kijitora-no-hito/android-apps/releases/download/phonetichoundversus-v1.2.0/PhoneticHoundVersus-1.2.0-lite-setup.exe)
 
 mp3 同梱版と mp3 無し版の違いは、BGM の魔王魂の曲（音楽：魔王魂）が入っているかどうかだけです。どちらからどちらへも上書きインストールでき、設定は引き継がれます。オンライン対戦も同梱版と無し版の人どうしで一緒に遊べます。mp3 無し版の BGM は、内蔵の演奏か自分の MP3 です。
 
@@ -101,11 +103,11 @@ Windows 10 / 11（64 bit）用です。キーボード、ゲームパッドで�
 
 タイトルの［オンライン対戦］から。初めてのときは名前（8 文字まで）を決めます。
 
-- **全員が 1.1.0**を入れてください。1.0.0 以前の版とは一緒に遊べません（対戦の決まりが変わったため）。今後、一緒に遊べなくなる変更を入れた版が出たときは、このページでお知らせします（合わない版の部屋には入れません）。
+- **全員が 1.2.0**を入れてください。1.1.0 以前の版とは一緒に遊べません（ステージの情報を送るようになったため）。今後、一緒に遊べなくなる変更を入れた版が出たときは、このページでお知らせします（合わない版の部屋には入れません）。
 - **部屋を作る**: ［部屋を作る］で 6 桁の部屋番号が出ます。番号を友達に伝えて入ってもらいます。「公開」を［する］にすると、番号を知らない人も一覧から入れます。
 - **番号で入る**: ［番号で入る］で、教えてもらった 6 桁の番号を入れます。
 - **公開の部屋をさがす**: 公開の部屋の一覧から選んで入ります。
-- 部屋を作った人（ホスト）が、ルール・時間切れ・人数（1〜4 対 1〜4）・CPU の強さを決めます。席を押すとそこへ移れます。ゲストが［準備 OK］にしたら、ホストが［開始］。
+- 部屋を作った人（ホスト）が、ルール・時間切れ・人数（1〜4 対 1〜4）・ステージ・CPU の強さを決めます。席を押すとそこへ移れます。ゲストが［準備 OK］にしたら、ホストが［開始］。
 - **空いた席は CPU** が戦います。試合の途中で抜けた人の席も CPU が引き継ぎます。
 - **ホストが抜けると部屋は閉じ、試合も終わります。**
 - 1 部屋に入れる人は **6 人まで**です（4 対 4 の残りの席は CPU）。
@@ -122,7 +124,7 @@ Windows 10 / 11（64 bit）用です。キーボード、ゲームパッドで�
 
 ### Windows 版
 
-1. 上の「Windows 版インストーラ」で `PhoneticHoundVersus-1.1.0-setup.exe`（mp3 無し版は `-lite-setup.exe`）を保存して開き、案内に従って［次へ］→［インストール］。管理者の権限は要りません。
+1. 上の「Windows 版インストーラ」で `PhoneticHoundVersus-1.2.0-setup.exe`（mp3 無し版は `-lite-setup.exe`）を保存して開き、案内に従って［次へ］→［インストール］。管理者の権限は要りません。
 2. 「Windows によって PC が保護されました」と出たら **［詳細情報］→［実行］** を押してください（個人で配っているためコード署名をしていません）。
 3. **更新**: ゲームを終わってから、新しい setup.exe を開くだけです。設定・セッティングはそのまま残ります。
 4. **アンインストール**: Windows の「設定」→「アプリ」から。設定は残ります（消すかどうかも聞かれます。保存先は `%APPDATA%\PhoneticHoundVersus`）。
@@ -147,7 +149,44 @@ Windows 10 / 11（64 bit）用です。キーボード、ゲームパッドで�
 - Phonetic Hound・Phonetic Hound Defence とは別のアプリです。両方入れても、互いのセーブには影響しません。
 - このアプリは GitHub でのみ配布しています。
 
-## この版でできること（1.1.0）
+## この版でできること（1.2.0）
+
+- **ステージ 10 種**: 訓練場・やぐら・川・長い壁・台地・丘・くぼ地・柱の森・堀と島・市街地。
+  - 箱・コンテナ・やぐらの段には跳んで乗れる。高い壁・柱は跳び越えられない。
+  - 川・堀の水の中は、地上の歩き・疾走・回避が遅くなる（跳べば遅くならない・橋の上は遅くならない）。
+  - 丘・坂の向こうには弾・レーザーが届かない（箱を貫くレーザーも地面では止まる）。
+  - CPU 戦・練習・観戦・オンラインの部屋（ホスト）で選べる（［おまかせ］も）。アーケードはステージごとに違う闘技場（ステージ 1 は訓練場）。
+  - CPU は箱・壁を回り込み、高い所へ跳んで乗り、水から上がる。
+- **2on2 アーケード**（アーケード → 2on2）: 自分と相棒の 2 人で、CPU のコンビ 8 組と順に 2 対 2。チームで 3 KO 先取・3 分・倒されても 5 秒で復活。
+  - 相棒は CPU（キャラ・アンテナ・役目を選べる。作った AI も）か、オンラインのもう 1 人（**協力プレイ**。部屋を作る / 番号で入る / 公開の部屋）。
+  - 敵のコンビは「前衛と後衛」「挟み撃ち」「集中砲火」「護衛」などの連携の型で動き、後のステージほど強く・息が合ってくる。最後はボスのコンビ。
+  - 負けたらコンティニュー（何回でも）。記録は 1 人 / 協力で別々。
+- **2on2 の協力で参加 / 敵として乱入**: 2on2 の入口で「協力を受け付ける」「乱入を受け付ける」を する にすると（最初は しない）、ほかの人が一覧から［協力で参加］か［敵として乱入］を選んで入れる。
+  - 乱入されると「NEW CHALLENGER!!」で試合を中断して 2 対 2 の乱入対戦（乱入した人は相棒の CPU と 2 人。作った AI を相棒にもできる）。
+  - ［AI を乱入させる（観戦）］で、作った AI どうしを乱入させて観戦。
+  - 乱入対戦の途中でも、CPU の席に人が入れる（最大 4 人。そのときは試合を最初から始め直す）。
+- 遊び方に「ステージ」「2on2 アーケード」のページ。攻撃の数値（近接・遠距離・溜め完了・特殊攻撃）は 1.1.0 と同じ。
+
+<table>
+<tr>
+<td align="center"><img src="images/stage_select.jpg" width="420" alt="ステージを選ぶ画面"><br>ステージは 10 種類。上から見た図で選ぶ</td>
+<td align="center"><img src="images/stage_tower.jpg" width="420" alt="やぐら"><br>やぐら: 段を跳んで登り、上から撃ちおろす</td>
+</tr>
+<tr>
+<td align="center"><img src="images/stage_city.jpg" width="420" alt="市街地"><br>市街地: コンテナの上を渡り歩ける</td>
+<td align="center"><img src="images/duo_intro.jpg" width="420" alt="2on2 アーケードの紹介"><br>2on2 アーケード: 敵のコンビの連携の型と強さ</td>
+</tr>
+<tr>
+<td align="center"><img src="images/duo_match.jpg" width="420" alt="2on2 の試合"><br>2on2 の試合（相棒は CPU のロボット）</td>
+<td align="center"><img src="images/duo_join.jpg" width="420" alt="2on2 を遊んでいる人の一覧"><br>協力で参加 / 敵として乱入 / AI を乱入させる</td>
+</tr>
+<tr>
+<td align="center"><img src="images/duo_challenger.jpg" width="420" alt="NEW CHALLENGER"><br>乱入されると NEW CHALLENGER!! で 2 対 2 に</td>
+<td></td>
+</tr>
+</table>
+
+## 1.1.0 でできるようになったこと
 
 - **特殊攻撃を追加**（キャラ 9 体 × 2 種・アンテナ 8 種 × 2 種 = 34 種類）。誘導弾・設置・範囲・速射・遅くて大火力の誘導など、キャラとアンテナごとに違う技。
   - ローリング中に遠距離 → キャラの技「ローリング射撃」
@@ -226,16 +265,16 @@ Windows 10 / 11（64 bit）用です。キーボード、ゲームパッドで�
 
 | 項目 | 内容 |
 | --- | --- |
-| バージョン | 1.1.0（2026-12-08） |
-| ファイル（Android 版・mp3 同梱版） | `phonetichoundversus-1.1.0-release.apk`（46,022,214 バイト） |
-| SHA-256 | `51E2D82D9409778F62596B18643C13ECCEEBF3F034E0645D4450A3DEB3E4DBED` |
-| ファイル（Android 版・mp3 無し版） | `phonetichoundversus-1.1.0-lite-release.apk`（6,032,241 バイト） |
-| SHA-256 | `45507F108ABDC689E7BDCC1568A5F53B393AB6210374A93DE5FE74D64FB3C184` |
+| バージョン | 1.2.0（2026-12-08） |
+| ファイル（Android 版・mp3 同梱版） | `phonetichoundversus-1.2.0-release.apk`（46,120,518 バイト） |
+| SHA-256 | `CA13703440E9E8BF58CA53CBB835830EE25613CF786C5CB25DE848D8E5BE2600` |
+| ファイル（Android 版・mp3 無し版） | `phonetichoundversus-1.2.0-lite-release.apk`（6,130,545 バイト） |
+| SHA-256 | `B8FFEAB74A1BECB3C53E5CE97A1AE224D413B7CBE5F550567006F75F35C940EC` |
 | 対応 Android | 7.0 以上（横画面） |
-| ファイル（Windows 版・mp3 同梱版） | `PhoneticHoundVersus-1.1.0-setup.exe`（70,628,867 バイト） |
-| SHA-256 | `3A95D2A1DC17F98684DD1050EC879FC4E4F71E1FE8F5BE685976B5309ED45395` |
-| ファイル（Windows 版・mp3 無し版） | `PhoneticHoundVersus-1.1.0-lite-setup.exe`（30,957,491 バイト） |
-| SHA-256 | `6DB30D55C11316FD8358CAAEEA8D2FA645833D5395766F39D375E8CFAB692335` |
+| ファイル（Windows 版・mp3 同梱版） | `PhoneticHoundVersus-1.2.0-setup.exe`（71,012,272 バイト） |
+| SHA-256 | `85C1EE16AE506E8A557075976C9AD3D8AC6CBA56E683A5E4E3CEEDCE73753BDB` |
+| ファイル（Windows 版・mp3 無し版） | `PhoneticHoundVersus-1.2.0-lite-setup.exe`（31,340,564 バイト） |
+| SHA-256 | `9CEA179E582F80D5B8C54AEFDA04561760635EDFFCA570CA7F5013B5C268F4BA` |
 | 対応 Windows | 10 / 11（64 bit） |
 | 価格 | 無料・広告なし・アプリ内課金なし・アカウント登録なし |
 
