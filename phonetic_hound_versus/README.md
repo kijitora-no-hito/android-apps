@@ -9,6 +9,19 @@ Android 版と Windows 版があり、**オンライン対戦では Android と 
 
 <p><img src="images/feature.png" width="540" alt="Phonetic Hound Versus"></p>
 
+## 技の紹介動画（1.1.0・約 6 分）
+
+<video controls preload="none" width="640" poster="images/demo-poster.jpg" src="demo-1.1.0.mp4"></video>
+
+[動画を開く（mp4・約 33 MB）](https://kijitora-no-hito.github.io/android-apps/phonetic_hound_versus/demo-1.1.0.mp4)
+
+キャラクター 9 体とアンテナ（武器）8 種の特殊攻撃を、名前と特徴の字幕つきで順に紹介します。最後に CPU（HARD）どうしの実際の対戦が入っています。
+
+- 0:00 題・特殊攻撃の出し方
+- 0:13 キャラクター 9 体の技（ローリング射撃・疾走ローリング射撃）
+- 2:05 ごろ アンテナ 8 種の技（溜め完了・ローリング溜め・疾走溜め）
+- 4:21 実際の対戦（3 試合。最後の試合は決着まで）
+
 ### [ユーザマニュアル（PDF・50 ページ・約 8 MB）](https://kijitora-no-hito.github.io/android-apps/phonetic_hound_versus/PhoneticHoundVersus-manual.pdf)
 
 入れ方・操作・戦い方・アンテナ 8 種・遊ぶモード・オンライン対戦・**AI 作成の全項目**・設定・困ったときを、図と画面写真つきでまとめた説明書です（1.1.0 用。画面写真は 1.0.0 のものです）。
