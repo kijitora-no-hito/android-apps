@@ -2,16 +2,16 @@
 
 # Phonetic Hound Versus
 
-> **1.0.0（2026-11-16）から正式版です。** 0.16.1-dev 以前の版とはオンラインで一緒に遊べません。前の版を入れている方は 1.0.0 に入れ直してください（上書きでき、設定は残ります）。
+> **1.1.0（2026-12-08）を公開しました。** 特殊攻撃 34 種類を追加し、溜めの時間を 1/3 にしました。**1.0.0 以前の版とはオンラインで一緒に遊べません。** 前の版を入れている方は 1.1.0 に入れ直してください（上書きでき、設定は残ります）。
 
 [Phonetic Hound](https://kijitora-no-hito.github.io/android-apps/phonetic_hound/) の世界のアンテナ使いたちが、光の壁に囲まれた闘技場で戦う、横画面の TPS 対戦ゲームです。
 Android 版と Windows 版があり、**オンライン対戦では Android と Windows で一緒に遊べます**。
 
 <p><img src="images/feature.png" width="540" alt="Phonetic Hound Versus"></p>
 
-### [ユーザマニュアル（PDF・45 ページ・約 8 MB）](https://kijitora-no-hito.github.io/android-apps/phonetic_hound_versus/PhoneticHoundVersus-manual.pdf)
+### [ユーザマニュアル（PDF・50 ページ・約 8 MB）](https://kijitora-no-hito.github.io/android-apps/phonetic_hound_versus/PhoneticHoundVersus-manual.pdf)
 
-入れ方・操作・戦い方・アンテナ 8 種・遊ぶモード・オンライン対戦・**AI 作成の全項目**・設定・困ったときを、図と画面写真つきでまとめた説明書です（1.0.0 用）。
+入れ方・操作・戦い方・アンテナ 8 種・遊ぶモード・オンライン対戦・**AI 作成の全項目**・設定・困ったときを、図と画面写真つきでまとめた説明書です（1.1.0 用。画面写真は 1.0.0 のものです）。
 
 ## どんなゲーム？
 
@@ -70,13 +70,13 @@ Android 版と Windows 版があり、**オンライン対戦では Android と 
 
 ## ダウンロード
 
-### [Android 版 APK をダウンロード（v1.0.0・mp3 同梱版・43.8 MB）](https://github.com/kijitora-no-hito/android-apps/releases/download/phonetichoundversus-v1.0.0/phonetichoundversus-1.0.0-release.apk)
+### [Android 版 APK をダウンロード（v1.1.0・mp3 同梱版・43.9 MB）](https://github.com/kijitora-no-hito/android-apps/releases/download/phonetichoundversus-v1.1.0/phonetichoundversus-1.1.0-release.apk)
 
-### [Android 版 APK・mp3 無し版（v1.0.0・5.7 MB）](https://github.com/kijitora-no-hito/android-apps/releases/download/phonetichoundversus-v1.0.0/phonetichoundversus-1.0.0-lite-release.apk)
+### [Android 版 APK・mp3 無し版（v1.1.0・5.8 MB）](https://github.com/kijitora-no-hito/android-apps/releases/download/phonetichoundversus-v1.1.0/phonetichoundversus-1.1.0-lite-release.apk)
 
-### [Windows 版インストーラをダウンロード（v1.0.0・mp3 同梱版・67.0 MB）](https://github.com/kijitora-no-hito/android-apps/releases/download/phonetichoundversus-v1.0.0/PhoneticHoundVersus-1.0.0-setup.exe)
+### [Windows 版インストーラをダウンロード（v1.1.0・mp3 同梱版・67.4 MB）](https://github.com/kijitora-no-hito/android-apps/releases/download/phonetichoundversus-v1.1.0/PhoneticHoundVersus-1.1.0-setup.exe)
 
-### [Windows 版インストーラ・mp3 無し版（v1.0.0・29.2 MB）](https://github.com/kijitora-no-hito/android-apps/releases/download/phonetichoundversus-v1.0.0/PhoneticHoundVersus-1.0.0-lite-setup.exe)
+### [Windows 版インストーラ・mp3 無し版（v1.1.0・29.5 MB）](https://github.com/kijitora-no-hito/android-apps/releases/download/phonetichoundversus-v1.1.0/PhoneticHoundVersus-1.1.0-lite-setup.exe)
 
 mp3 同梱版と mp3 無し版の違いは、BGM の魔王魂の曲（音楽：魔王魂）が入っているかどうかだけです。どちらからどちらへも上書きインストールでき、設定は引き継がれます。オンライン対戦も同梱版と無し版の人どうしで一緒に遊べます。mp3 無し版の BGM は、内蔵の演奏か自分の MP3 です。
 
@@ -88,7 +88,7 @@ Windows 10 / 11（64 bit）用です。キーボード、ゲームパッドで�
 
 タイトルの［オンライン対戦］から。初めてのときは名前（8 文字まで）を決めます。
 
-- **全員が 1.0.0 以降**を入れてください。0.16.1-dev 以前の版とは一緒に遊べません。今後、一緒に遊べなくなる変更を入れた版が出たときは、このページでお知らせします（合わない版の部屋には入れません）。
+- **全員が 1.1.0**を入れてください。1.0.0 以前の版とは一緒に遊べません（対戦の決まりが変わったため）。今後、一緒に遊べなくなる変更を入れた版が出たときは、このページでお知らせします（合わない版の部屋には入れません）。
 - **部屋を作る**: ［部屋を作る］で 6 桁の部屋番号が出ます。番号を友達に伝えて入ってもらいます。「公開」を［する］にすると、番号を知らない人も一覧から入れます。
 - **番号で入る**: ［番号で入る］で、教えてもらった 6 桁の番号を入れます。
 - **公開の部屋をさがす**: 公開の部屋の一覧から選んで入ります。
@@ -109,7 +109,7 @@ Windows 10 / 11（64 bit）用です。キーボード、ゲームパッドで�
 
 ### Windows 版
 
-1. 上の「Windows 版インストーラ」で `PhoneticHoundVersus-1.0.0-setup.exe`（mp3 無し版は `-lite-setup.exe`）を保存して開き、案内に従って［次へ］→［インストール］。管理者の権限は要りません。
+1. 上の「Windows 版インストーラ」で `PhoneticHoundVersus-1.1.0-setup.exe`（mp3 無し版は `-lite-setup.exe`）を保存して開き、案内に従って［次へ］→［インストール］。管理者の権限は要りません。
 2. 「Windows によって PC が保護されました」と出たら **［詳細情報］→［実行］** を押してください（個人で配っているためコード署名をしていません）。
 3. **更新**: ゲームを終わってから、新しい setup.exe を開くだけです。設定・セッティングはそのまま残ります。
 4. **アンインストール**: Windows の「設定」→「アプリ」から。設定は残ります（消すかどうかも聞かれます。保存先は `%APPDATA%\PhoneticHoundVersus`）。
@@ -134,7 +134,24 @@ Windows 10 / 11（64 bit）用です。キーボード、ゲームパッドで�
 - Phonetic Hound・Phonetic Hound Defence とは別のアプリです。両方入れても、互いのセーブには影響しません。
 - このアプリは GitHub でのみ配布しています。
 
-## この版でできること（1.0.0）
+## この版でできること（1.1.0）
+
+- **特殊攻撃を追加**（キャラ 9 体 × 2 種・アンテナ 8 種 × 2 種 = 34 種類）。誘導弾・設置・範囲・速射・遅くて大火力の誘導など、キャラとアンテナごとに違う技。
+  - ローリング中に遠距離 → キャラの技「ローリング射撃」
+  - 疾走からローリングして、ローリング中に遠距離 → キャラの技「疾走ローリング射撃」
+  - 溜め完了を押したままローリングして、ローリング中に放す → アンテナの技「ローリング溜め」
+  - 溜め完了を押したまま疾走して、疾走中に放す → アンテナの技「疾走溜め」
+  - 技ごとに待ち時間とスタミナがある（試合中は画面の下の 4 つの札で見られる）。ローリング中に技を出すと、その瞬間に回避の無敵が切れる。
+- **溜めの時間が 1/3 に**。そのかわり溜め完了の攻撃のあと、次の遠距離まで 1.2 秒の待ち。溜めている間はローリング・疾走をしても溜めが消えない。
+- **ひるみ中に受けるダメージが減る**: ひるみが続いている間に受けたダメージが 25 を超えると、その先は半分（28 を超えると 1/4）。最初の 1 発・致命の一撃・ふつうの連続技は変わらない。
+- **永久コンボの修正**: 近接 1 段 → 疾走キャンセル → 近接 1 段… の振り直しは、2 回目でダウン。
+- **CPU が特殊攻撃を使い、戦い方を切り替える**（寄って攻める・離れて撃つ・設置や誘導で追い込む・溜め技で制圧・待って返す）。ロックを外した動きも使う。
+- 遊び方・タイトルのデモ・練習・アンテナの見本に特殊攻撃を追加。キャラ選択・アンテナ選択の画面に技の説明。
+
+<p><img src="images/skill_1.jpg" width="540" alt="特殊攻撃（誘導弾）"></p>
+<p><img src="images/skill_2.jpg" width="540" alt="特殊攻撃（急降下）"></p>
+
+## 1.0.0 でできるようになったこと
 
 - **新しいメニュー**: 対戦・ひとりで・オプションに分けた入口、前回の続きをすぐ始める［すぐ遊ぶ］、初回の案内、押せるボタンの案内。BGM は場面の切り替わりでなめらかに入れ替わる。
 - **友達に紹介**（オプション →［友達に紹介］）: ダウンロード用の QR コードを画面に出す。Android / Windows、BGM あり / BGM なし（軽い版）を選べる。説明ページの QR と URL のコピーも。
@@ -196,16 +213,16 @@ Windows 10 / 11（64 bit）用です。キーボード、ゲームパッドで�
 
 | 項目 | 内容 |
 | --- | --- |
-| バージョン | 1.0.0（2026-11-16） |
-| ファイル（Android 版・mp3 同梱版） | `phonetichoundversus-1.0.0-release.apk`（45,939,746 バイト） |
-| SHA-256 | `28AE40738D404C5F2CAE6675D8C3AC4A0AF4E00450EB8AD01CA1FB450F28F1E0` |
-| ファイル（Android 版・mp3 無し版） | `phonetichoundversus-1.0.0-lite-release.apk`（5,949,773 バイト） |
-| SHA-256 | `A5803BFB0A30C73093822D8ED854F78D6D783C8E60818560335D5B6AC8E27B70` |
+| バージョン | 1.1.0（2026-12-08） |
+| ファイル（Android 版・mp3 同梱版） | `phonetichoundversus-1.1.0-release.apk`（46,022,214 バイト） |
+| SHA-256 | `51E2D82D9409778F62596B18643C13ECCEEBF3F034E0645D4450A3DEB3E4DBED` |
+| ファイル（Android 版・mp3 無し版） | `phonetichoundversus-1.1.0-lite-release.apk`（6,032,241 バイト） |
+| SHA-256 | `45507F108ABDC689E7BDCC1568A5F53B393AB6210374A93DE5FE74D64FB3C184` |
 | 対応 Android | 7.0 以上（横画面） |
-| ファイル（Windows 版・mp3 同梱版） | `PhoneticHoundVersus-1.0.0-setup.exe`（70,268,789 バイト） |
-| SHA-256 | `9902120B8FA68207812898817CB397FF1BB9303B9F7F169B94E37EC3BC6A5B4B` |
-| ファイル（Windows 版・mp3 無し版） | `PhoneticHoundVersus-1.0.0-lite-setup.exe`（30,594,785 バイト） |
-| SHA-256 | `FDF3BDDBE42A248DEAC6D345ECD78A2D72B313243074B6A683502B1CE50DFF5B` |
+| ファイル（Windows 版・mp3 同梱版） | `PhoneticHoundVersus-1.1.0-setup.exe`（70,628,867 バイト） |
+| SHA-256 | `3A95D2A1DC17F98684DD1050EC879FC4E4F71E1FE8F5BE685976B5309ED45395` |
+| ファイル（Windows 版・mp3 無し版） | `PhoneticHoundVersus-1.1.0-lite-setup.exe`（30,957,491 バイト） |
+| SHA-256 | `6DB30D55C11316FD8358CAAEEA8D2FA645833D5395766F39D375E8CFAB692335` |
 | 対応 Windows | 10 / 11（64 bit） |
 | 価格 | 無料・広告なし・アプリ内課金なし・アカウント登録なし |
 
